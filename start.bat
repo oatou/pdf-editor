@@ -1,0 +1,3 @@
+@echo off
+echo PDF Editor を起動しています...
+start "" "release\win-unpacked\PDF Editor.exe"

@@ -1,0 +1,3 @@
+@echo off
+echo PDF Editor (Portable) を起動しています...
+start "" "release\PDF Editor 1.0.0.exe"
